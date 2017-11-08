@@ -1,4 +1,4 @@
-## Goal
-_to create a generic file parser that assumes begin/end tags to be used_
-## Motivation
-_Visual Studio .sln files do not use any formal tagging structure as .csproj files do_
+### Goal
+Create a generic file parser that accepts begin/end tags.
+### Motivation
+Visual Studio .sln files do not use any formal tagging structure as .csproj, .xml, .csv
